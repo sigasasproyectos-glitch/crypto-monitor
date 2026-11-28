@@ -44,7 +44,7 @@
     },
     "ETH": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.15,
         "direction": "down",
         "ts": 1795874092
