@@ -66,7 +66,7 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.84,
         "direction": "down",
         "ts": 1795874092
