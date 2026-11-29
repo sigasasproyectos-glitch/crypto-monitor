@@ -2,7 +2,7 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.12,
         "direction": "down",
         "ts": 1795874092
@@ -16,7 +16,7 @@
     },
     "AVAX": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.12,
         "direction": "down",
         "ts": 1795874092
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": -5.84,
-        "direction": "down",
-        "ts": 1795874092
+        "armed": false,
+        "change": 6.25,
+        "direction": "up",
+        "ts": 1795979255
       },
       "ref": {
         "date": "2026-10-31",
