@@ -2,10 +2,10 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": true,
-        "change": -5.12,
-        "direction": "down",
-        "ts": 1795874092
+        "armed": false,
+        "change": 5.33,
+        "direction": "up",
+        "ts": 1796127229
       },
       "ref": {
         "date": "2026-10-24",
@@ -130,10 +130,10 @@
     },
     "SUI": {
       "alert24": {
-        "armed": true,
-        "change": 7.33,
+        "armed": false,
+        "change": 5.13,
         "direction": "up",
-        "ts": 1795702342
+        "ts": 1796127229
       },
       "ref": {
         "date": "2026-10-24",
