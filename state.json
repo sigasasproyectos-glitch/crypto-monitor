@@ -90,7 +90,7 @@
         "price": 13.98,
         "source": "auto"
       },
-      "ref_band": -3
+      "ref_band": -4
     },
     "PAXG": {
       "ref": {
@@ -116,10 +116,10 @@
     },
     "SOL": {
       "alert24": {
-        "armed": true,
-        "change": -11.31,
+        "armed": false,
+        "change": -5.2,
         "direction": "down",
-        "ts": 1796303547
+        "ts": 1796404507
       },
       "ref": {
         "date": "2026-10-10",
