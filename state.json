@@ -2,7 +2,7 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -7.83,
         "direction": "down",
         "ts": 1796303547
@@ -16,7 +16,7 @@
     },
     "AVAX": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -7.8,
         "direction": "down",
         "ts": 1796303547
@@ -44,7 +44,7 @@
     },
     "ETH": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -9.17,
         "direction": "down",
         "ts": 1796303547
@@ -66,7 +66,7 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -11.49,
         "direction": "down",
         "ts": 1796303547
@@ -80,7 +80,7 @@
     },
     "LINK": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -6.38,
         "direction": "down",
         "ts": 1796303547
@@ -116,7 +116,7 @@
     },
     "SOL": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -11.31,
         "direction": "down",
         "ts": 1796303547
@@ -130,7 +130,7 @@
     },
     "SUI": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -8.91,
         "direction": "down",
         "ts": 1796303547
@@ -154,7 +154,7 @@
         "price": 1.4378,
         "source": "manual"
       },
-      "ref_band": -3
+      "ref_band": -4
     }
   },
   "telegram_offset": 102990108
