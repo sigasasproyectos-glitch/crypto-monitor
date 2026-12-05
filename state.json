@@ -26,7 +26,7 @@
         "price": 10.38,
         "source": "manual"
       },
-      "ref_band": -4
+      "ref_band": -5
     },
     "BTC": {
       "alert24": {
@@ -54,7 +54,7 @@
         "price": 2599.0,
         "source": "manual"
       },
-      "ref_band": -4
+      "ref_band": -5
     },
     "EURC": {
       "ref": {
@@ -90,7 +90,7 @@
         "price": 13.98,
         "source": "auto"
       },
-      "ref_band": -4
+      "ref_band": -5
     },
     "PAXG": {
       "ref": {
@@ -154,7 +154,7 @@
         "price": 1.4378,
         "source": "manual"
       },
-      "ref_band": -4
+      "ref_band": -5
     }
   },
   "telegram_offset": 102990108
