@@ -66,7 +66,7 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 10.76,
         "direction": "up",
         "ts": 1796560779
@@ -80,7 +80,7 @@
     },
     "LINK": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.09,
         "direction": "up",
         "ts": 1796560779
@@ -102,7 +102,7 @@
     },
     "POL": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 6.84,
         "direction": "up",
         "ts": 1796560779
@@ -130,7 +130,7 @@
     },
     "SUI": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 10.19,
         "direction": "up",
         "ts": 1796560779
@@ -154,7 +154,7 @@
         "price": 1.4378,
         "source": "manual"
       },
-      "ref_band": -5
+      "ref_band": -4
     }
   },
   "telegram_offset": 102990108
