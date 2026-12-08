@@ -2,7 +2,7 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 8.53,
         "direction": "up",
         "ts": 1796560779
@@ -16,7 +16,7 @@
     },
     "AVAX": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 7.38,
         "direction": "up",
         "ts": 1796560779
@@ -30,7 +30,7 @@
     },
     "BTC": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 9.56,
         "direction": "up",
         "ts": 1796560779
@@ -44,7 +44,7 @@
     },
     "ETH": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 8.13,
         "direction": "up",
         "ts": 1796560779
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 10.76,
-        "direction": "up",
-        "ts": 1796560779
+        "armed": false,
+        "change": -5.75,
+        "direction": "down",
+        "ts": 1796692862
       },
       "ref": {
         "date": "2026-10-31",
@@ -144,7 +144,7 @@
     },
     "XRP": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 7.16,
         "direction": "up",
         "ts": 1796560779
