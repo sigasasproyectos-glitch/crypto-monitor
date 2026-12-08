@@ -116,7 +116,7 @@
     },
     "SOL": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 11.21,
         "direction": "up",
         "ts": 1796560779
