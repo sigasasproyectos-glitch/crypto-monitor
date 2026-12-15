@@ -2,7 +2,7 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.73,
         "direction": "down",
         "ts": 1797306131
@@ -44,7 +44,7 @@
     },
     "ETH": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -6.17,
         "direction": "down",
         "ts": 1797306131
@@ -80,7 +80,7 @@
     },
     "LINK": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.42,
         "direction": "down",
         "ts": 1797306131
@@ -144,7 +144,7 @@
     },
     "XRP": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.25,
         "direction": "down",
         "ts": 1797306131
