@@ -2,10 +2,10 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": true,
-        "change": -5.73,
-        "direction": "down",
-        "ts": 1797306131
+        "armed": false,
+        "change": 7.77,
+        "direction": "up",
+        "ts": 1797519206
       },
       "ref": {
         "date": "2026-10-24",
@@ -16,10 +16,10 @@
     },
     "AVAX": {
       "alert24": {
-        "armed": true,
-        "change": 7.38,
+        "armed": false,
+        "change": 7.44,
         "direction": "up",
-        "ts": 1796560779
+        "ts": 1797519206
       },
       "ref": {
         "date": "2026-10-13",
@@ -44,10 +44,10 @@
     },
     "ETH": {
       "alert24": {
-        "armed": true,
-        "change": -6.17,
-        "direction": "down",
-        "ts": 1797306131
+        "armed": false,
+        "change": 8.29,
+        "direction": "up",
+        "ts": 1797519206
       },
       "ref": {
         "date": "2026-10-10",
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 5.9,
+        "armed": false,
+        "change": 6.93,
         "direction": "up",
-        "ts": 1797419222
+        "ts": 1797519206
       },
       "ref": {
         "date": "2026-10-31",
@@ -130,10 +130,10 @@
     },
     "SUI": {
       "alert24": {
-        "armed": true,
-        "change": -6.01,
-        "direction": "down",
-        "ts": 1797306131
+        "armed": false,
+        "change": 8.06,
+        "direction": "up",
+        "ts": 1797519206
       },
       "ref": {
         "date": "2026-10-24",
