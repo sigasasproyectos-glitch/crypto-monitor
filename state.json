@@ -130,7 +130,7 @@
     },
     "SUI": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -6.01,
         "direction": "down",
         "ts": 1797306131
