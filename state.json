@@ -80,10 +80,10 @@
     },
     "LINK": {
       "alert24": {
-        "armed": true,
-        "change": -5.42,
-        "direction": "down",
-        "ts": 1797306131
+        "armed": false,
+        "change": 5.43,
+        "direction": "up",
+        "ts": 1797493607
       },
       "ref": {
         "date": "2026-10-06",
