@@ -30,7 +30,7 @@
     },
     "BTC": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.45,
         "direction": "up",
         "ts": 1797535860
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 6.93,
-        "direction": "up",
-        "ts": 1797519206
+        "armed": false,
+        "change": -5.51,
+        "direction": "down",
+        "ts": 1797560361
       },
       "ref": {
         "date": "2026-10-31",
@@ -116,7 +116,7 @@
     },
     "SOL": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 7.52,
         "direction": "up",
         "ts": 1797535860
