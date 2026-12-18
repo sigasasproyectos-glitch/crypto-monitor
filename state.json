@@ -67,9 +67,9 @@
     "HYPE": {
       "alert24": {
         "armed": false,
-        "change": -5.51,
-        "direction": "down",
-        "ts": 1797560361
+        "change": 5.06,
+        "direction": "up",
+        "ts": 1797636395
       },
       "ref": {
         "date": "2026-10-31",
@@ -90,7 +90,7 @@
         "price": 13.98,
         "source": "auto"
       },
-      "ref_band": -5
+      "ref_band": -4
     },
     "PAXG": {
       "ref": {
