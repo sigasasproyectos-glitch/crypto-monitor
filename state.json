@@ -2,7 +2,7 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 7.06,
         "direction": "up",
         "ts": 1797668874
@@ -30,7 +30,7 @@
     },
     "BTC": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.25,
         "direction": "up",
         "ts": 1797647371
@@ -44,7 +44,7 @@
     },
     "ETH": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 9.5,
         "direction": "up",
         "ts": 1797647371
@@ -66,7 +66,7 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.06,
         "direction": "up",
         "ts": 1797636395
@@ -80,7 +80,7 @@
     },
     "LINK": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 6.83,
         "direction": "up",
         "ts": 1797647371
@@ -130,7 +130,7 @@
     },
     "SUI": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 8.26,
         "direction": "up",
         "ts": 1797647371
@@ -144,7 +144,7 @@
     },
     "XRP": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.82,
         "direction": "up",
         "ts": 1797668874
