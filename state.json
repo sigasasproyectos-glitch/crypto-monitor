@@ -30,10 +30,10 @@
     },
     "BTC": {
       "alert24": {
-        "armed": true,
-        "change": 5.45,
+        "armed": false,
+        "change": 5.25,
         "direction": "up",
-        "ts": 1797535860
+        "ts": 1797647371
       },
       "ref": {
         "date": "2026-10-10",
@@ -44,10 +44,10 @@
     },
     "ETH": {
       "alert24": {
-        "armed": true,
-        "change": 8.29,
+        "armed": false,
+        "change": 9.5,
         "direction": "up",
-        "ts": 1797519206
+        "ts": 1797647371
       },
       "ref": {
         "date": "2026-10-10",
@@ -80,10 +80,10 @@
     },
     "LINK": {
       "alert24": {
-        "armed": true,
-        "change": 11.39,
+        "armed": false,
+        "change": 6.83,
         "direction": "up",
-        "ts": 1797535860
+        "ts": 1797647371
       },
       "ref": {
         "date": "2026-10-06",
@@ -116,10 +116,10 @@
     },
     "SOL": {
       "alert24": {
-        "armed": true,
-        "change": 7.52,
+        "armed": false,
+        "change": 7.37,
         "direction": "up",
-        "ts": 1797535860
+        "ts": 1797647371
       },
       "ref": {
         "date": "2026-10-10",
@@ -130,10 +130,10 @@
     },
     "SUI": {
       "alert24": {
-        "armed": true,
-        "change": 8.06,
+        "armed": false,
+        "change": 8.26,
         "direction": "up",
-        "ts": 1797519206
+        "ts": 1797647371
       },
       "ref": {
         "date": "2026-10-24",
