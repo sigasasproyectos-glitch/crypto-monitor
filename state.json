@@ -2,10 +2,10 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": true,
-        "change": 7.06,
-        "direction": "up",
-        "ts": 1797668874
+        "armed": false,
+        "change": -5.32,
+        "direction": "down",
+        "ts": 1797878345
       },
       "ref": {
         "date": "2026-10-24",
@@ -102,10 +102,10 @@
     },
     "POL": {
       "alert24": {
-        "armed": true,
-        "change": 6.2,
-        "direction": "up",
-        "ts": 1797535860
+        "armed": false,
+        "change": -5.63,
+        "direction": "down",
+        "ts": 1797878345
       },
       "ref": {
         "date": "2026-10-10",
@@ -130,10 +130,10 @@
     },
     "SUI": {
       "alert24": {
-        "armed": true,
-        "change": 8.26,
-        "direction": "up",
-        "ts": 1797647371
+        "armed": false,
+        "change": -5.25,
+        "direction": "down",
+        "ts": 1797878345
       },
       "ref": {
         "date": "2026-10-24",
