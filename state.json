@@ -30,10 +30,10 @@
     },
     "BTC": {
       "alert24": {
-        "armed": true,
-        "change": 5.25,
+        "armed": false,
+        "change": 5.08,
         "direction": "up",
-        "ts": 1797647371
+        "ts": 1797973082
       },
       "ref": {
         "date": "2026-10-10",
@@ -102,7 +102,7 @@
     },
     "POL": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.63,
         "direction": "down",
         "ts": 1797878345
