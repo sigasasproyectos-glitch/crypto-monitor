@@ -30,7 +30,7 @@
     },
     "BTC": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.08,
         "direction": "up",
         "ts": 1797973082
