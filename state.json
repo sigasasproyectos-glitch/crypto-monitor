@@ -44,10 +44,10 @@
     },
     "ETH": {
       "alert24": {
-        "armed": true,
-        "change": 9.5,
+        "armed": false,
+        "change": 5.05,
         "direction": "up",
-        "ts": 1797647371
+        "ts": 1798010222
       },
       "ref": {
         "date": "2026-10-10",
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 5.06,
+        "armed": false,
+        "change": 5.08,
         "direction": "up",
-        "ts": 1797636395
+        "ts": 1798010222
       },
       "ref": {
         "date": "2026-10-31",
