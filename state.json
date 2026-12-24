@@ -16,10 +16,10 @@
     },
     "AVAX": {
       "alert24": {
-        "armed": true,
-        "change": 7.44,
+        "armed": false,
+        "change": 5.95,
         "direction": "up",
-        "ts": 1797519206
+        "ts": 1798123840
       },
       "ref": {
         "date": "2026-10-13",
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 5.08,
+        "armed": false,
+        "change": 5.05,
         "direction": "up",
-        "ts": 1798010222
+        "ts": 1798123840
       },
       "ref": {
         "date": "2026-10-31",
@@ -144,10 +144,10 @@
     },
     "XRP": {
       "alert24": {
-        "armed": true,
-        "change": 5.82,
+        "armed": false,
+        "change": 5.25,
         "direction": "up",
-        "ts": 1797668874
+        "ts": 1798123840
       },
       "ref": {
         "date": "2026-10-10",
