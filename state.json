@@ -144,7 +144,7 @@
     },
     "XRP": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": 5.25,
         "direction": "up",
         "ts": 1798123840
