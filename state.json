@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 5.05,
-        "direction": "up",
-        "ts": 1798123840
+        "armed": false,
+        "change": -6.37,
+        "direction": "down",
+        "ts": 1798571493
       },
       "ref": {
         "date": "2026-10-31",
