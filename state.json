@@ -2,10 +2,10 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": true,
-        "change": -5.32,
-        "direction": "down",
-        "ts": 1797878345
+        "armed": false,
+        "change": 5.22,
+        "direction": "up",
+        "ts": 1798682274
       },
       "ref": {
         "date": "2026-10-24",
@@ -30,10 +30,10 @@
     },
     "BTC": {
       "alert24": {
-        "armed": true,
-        "change": 5.08,
+        "armed": false,
+        "change": 5.55,
         "direction": "up",
-        "ts": 1797973082
+        "ts": 1798682274
       },
       "ref": {
         "date": "2026-10-10",
@@ -44,10 +44,10 @@
     },
     "ETH": {
       "alert24": {
-        "armed": true,
-        "change": 5.05,
+        "armed": false,
+        "change": 6.46,
         "direction": "up",
-        "ts": 1798010222
+        "ts": 1798682274
       },
       "ref": {
         "date": "2026-10-10",
@@ -80,10 +80,10 @@
     },
     "LINK": {
       "alert24": {
-        "armed": true,
-        "change": 6.83,
+        "armed": false,
+        "change": 5.69,
         "direction": "up",
-        "ts": 1797647371
+        "ts": 1798682274
       },
       "ref": {
         "date": "2026-10-06",
