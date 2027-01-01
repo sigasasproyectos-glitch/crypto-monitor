@@ -80,7 +80,7 @@
     },
     "LINK": {
       "alert24": {
-        "armed": false,
+        "armed": true,
         "change": -5.18,
         "direction": "down",
         "ts": 1798773392
