@@ -30,10 +30,10 @@
     },
     "BTC": {
       "alert24": {
-        "armed": true,
-        "change": 5.55,
-        "direction": "up",
-        "ts": 1798682274
+        "armed": false,
+        "change": -5.43,
+        "direction": "down",
+        "ts": 1798850584
       },
       "ref": {
         "date": "2026-10-10",
@@ -102,17 +102,17 @@
     },
     "POL": {
       "alert24": {
-        "armed": true,
-        "change": 5.16,
-        "direction": "up",
-        "ts": 1798666520
+        "armed": false,
+        "change": -5.55,
+        "direction": "down",
+        "ts": 1798850584
       },
       "ref": {
         "date": "2026-10-10",
         "price": 0.1044,
         "source": "manual"
       },
-      "ref_band": -4
+      "ref_band": -5
     },
     "SOL": {
       "alert24": {
@@ -154,7 +154,7 @@
         "price": 1.4378,
         "source": "manual"
       },
-      "ref_band": -4
+      "ref_band": -5
     }
   },
   "telegram_offset": 102990108
