@@ -130,10 +130,10 @@
     },
     "SUI": {
       "alert24": {
-        "armed": true,
-        "change": -5.25,
+        "armed": false,
+        "change": -5.8,
         "direction": "down",
-        "ts": 1797878345
+        "ts": 1798874054
       },
       "ref": {
         "date": "2026-10-24",
