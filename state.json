@@ -2,10 +2,10 @@
   "coins": {
     "ADA": {
       "alert24": {
-        "armed": true,
-        "change": 5.22,
-        "direction": "up",
-        "ts": 1798682274
+        "armed": false,
+        "change": -7.79,
+        "direction": "down",
+        "ts": 1798900655
       },
       "ref": {
         "date": "2026-10-24",
@@ -16,10 +16,10 @@
     },
     "AVAX": {
       "alert24": {
-        "armed": true,
-        "change": 5.95,
-        "direction": "up",
-        "ts": 1798123840
+        "armed": false,
+        "change": -6.36,
+        "direction": "down",
+        "ts": 1798900655
       },
       "ref": {
         "date": "2026-10-13",
@@ -44,10 +44,10 @@
     },
     "ETH": {
       "alert24": {
-        "armed": true,
-        "change": 6.46,
-        "direction": "up",
-        "ts": 1798682274
+        "armed": false,
+        "change": -5.65,
+        "direction": "down",
+        "ts": 1798900655
       },
       "ref": {
         "date": "2026-10-10",
@@ -66,10 +66,10 @@
     },
     "HYPE": {
       "alert24": {
-        "armed": true,
-        "change": 7.2,
-        "direction": "up",
-        "ts": 1798708217
+        "armed": false,
+        "change": -5.89,
+        "direction": "down",
+        "ts": 1798900655
       },
       "ref": {
         "date": "2026-10-31",
@@ -80,10 +80,10 @@
     },
     "LINK": {
       "alert24": {
-        "armed": true,
-        "change": -5.18,
+        "armed": false,
+        "change": -5.87,
         "direction": "down",
-        "ts": 1798773392
+        "ts": 1798900655
       },
       "ref": {
         "date": "2026-10-06",
@@ -116,10 +116,10 @@
     },
     "SOL": {
       "alert24": {
-        "armed": true,
-        "change": 7.37,
-        "direction": "up",
-        "ts": 1797647371
+        "armed": false,
+        "change": -5.08,
+        "direction": "down",
+        "ts": 1798900655
       },
       "ref": {
         "date": "2026-10-10",
